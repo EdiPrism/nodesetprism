@@ -6,6 +6,21 @@
 
 **Deterministic, 100% offline / air-gapped industrial automation information-model workbench for `OPC UA NodeSet2` (`UANodeSet` XML, `.uanodeset`, `.nodeset2`) featuring zero-hijack AddressSpace exploration across all 8 OPC UA NodeClasses, `NamespaceUri`/`Alias`/Namespace-0 DataType & `AccessLevel` resolution, offline structural validation, semantic `Ctrl+D` NodeSet diff, 1-click `C99 (open62541)` / `Rust` / `Java (Eclipse Milo)` / `Python (asyncua)` `NodeId` codegen, and deterministic `HmacSHA256` Factory NDA scrubbing across all JetBrains IDEs.**
 
+![NodeSetPrism Live IDE Walkthrough](./assets/nodesetprism-showcase.gif)
+
+---
+
+## Live JetBrains IDE Captures
+
+| Feature | Live Capture |
+| :--- | :--- |
+| **Zero-Hijack OPC UA NodeSet2 AddressSpace & References** | ![AddressSpace & References](./assets/01-opcua-addressspace-and-references.png) |
+| **`UADataType` Struct / Enum Fields & Namespace Inspector** | ![DataType Struct Fields](./assets/02-opcua-datatype-struct-and-fields.png) |
+| **Offline `NodeSet2` Validator (`NodeId`, `ns=X`, References)** | ![NodeSet2 Validator](./assets/03-nodeset2-validator-id-ns-refs.png) |
+| **Semantic OPC UA Information Model Diff (`Ctrl+D`)** | ![Semantic Model Diff](./assets/04-semantic-opcua-model-diff-ctrl-d.png) |
+| **1-Click `C99 (open62541)`, `Rust`, `Java (Milo)` & `Python` Codegen** | ![Multi-Language NodeId Codegen](./assets/05-c99-rust-java-python-nodeid-codegen.png) |
+| **Deterministic `HmacSHA256` Factory NDA Scrubber (`Alt+Shift+R`)** | ![Factory NDA Scrubber](./assets/06-factory-nda-nodeset-scrubber.png) |
+
 ---
 
 ## Free Tier vs. `[Pro]` Feature Matrix
