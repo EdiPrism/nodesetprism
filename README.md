@@ -1,8 +1,9 @@
 # NodeSetPrism OPC UA Viewer — Offline OPC UA NodeSet2 (`UANodeSet`) Model Inspector, Validator, Diff & Codegen for JetBrains IDEs
 
+[![JetBrains Marketplace](https://img.shields.io/badge/JetBrains_Marketplace-%2337172-000000?logo=jetbrains)](https://plugins.jetbrains.com/plugin/37172-nodesetprism-opc-ua-viewer)
 [![Portal](https://img.shields.io/badge/Docs_%26_Reference-ediprism.github.io%2Fnodeset%2F-6D28D9)](https://ediprism.github.io/nodeset/)
 [![Execution](https://img.shields.io/badge/Execution-100%25_Offline_%26_Air--Gapped-10B981)](https://ediprism.github.io/privacy.html)
-[![Platform](https://img.shields.io/badge/JetBrains_IDEs-2025.1%2B_(CLion_%2F_RustRover_%2F_IDEA_%2F_Rider_%2F_PyCharm)-087CFA)](https://plugins.jetbrains.com/vendor/21745)
+[![Platform](https://img.shields.io/badge/JetBrains_IDEs-2025.1%2B_(CLion_%2F_RustRover_%2F_IDEA_%2F_Rider_%2F_PyCharm)-087CFA)](https://plugins.jetbrains.com/plugin/37172-nodesetprism-opc-ua-viewer)
 
 **Deterministic, 100% offline / air-gapped industrial automation information-model workbench for `OPC UA NodeSet2` (`UANodeSet` XML, `.uanodeset`, `.nodeset2`) featuring zero-hijack AddressSpace exploration across all 8 OPC UA NodeClasses, `NamespaceUri`/`Alias`/Namespace-0 DataType & `AccessLevel` resolution, offline structural validation, semantic `Ctrl+D` NodeSet diff, 1-click `C99 (open62541)` / `Rust` / `Java (Eclipse Milo)` / `Python (asyncua)` `NodeId` codegen, and deterministic `HmacSHA256` Factory NDA scrubbing across all JetBrains IDEs.**
 
